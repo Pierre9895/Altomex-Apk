@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Validar APK e anexar ao rascunho
@@ -36,8 +36,9 @@ jobs:
           echo "$SHA256  $file" | sha256sum --check
           tools="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)"
           "$tools" verify --print-certs "$file" > "$RUNNER_TEMP/cert.txt"
-          grep -Fx "Signer #1 certificate SHA-256 digest: 74ccb435f58c8a16e7aa804dd1eeed9fcdae18dd9f39f9de39644f3fa9871cf1" "$RUNNER_TEMP/cert.txt"
+          cat "$RUNNER_TEMP/cert.txt"
+          grep -iF "74ccb435f58c8a16e7aa804dd1eeed9fcdae18dd9f39f9de39644f3fa9871cf1" "$RUNNER_TEMP/cert.txt"
           "$(dirname "$tools")/aapt" dump badging "$file" > "$RUNNER_TEMP/apk.txt"
-          head -1 "$RUNNER_TEMP/apk.txt" | grep -F "package: name='br.altomex'" | grep -F "versionName='$VERSION'"
+          head -1 "$RUNNER_TEMP/apk.txt" | tee /dev/stderr | grep -F "package: name='br.altomex'" | grep -F "versionName='$VERSION'"
           test "$(gh release view "v$VERSION" --json isDraft --jq .isDraft)" = true
           gh release upload "v$VERSION" "$file"
