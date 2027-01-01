@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Pierre9895/Altomex-Apk/releases/download/v2.5/Altomex-2.5.apk">Baixar o APK 2.5</a></strong>
+  <strong><a href="https://github.com/Pierre9895/Altomex-Apk/releases/download/v2.6/Altomex-2.6.apk">Baixar o APK 2.6</a></strong>
   &nbsp;·&nbsp; Android 9 ou superior
   &nbsp;·&nbsp; <a href="https://github.com/Pierre9895/Altomex-Apk/releases/latest">Última versão</a>
 </p>
@@ -26,6 +26,15 @@
 <p align="center"><em>Toque em qualquer imagem para ampliar.</em></p>
 
 Abra **Som** e role até **Ajuste fino**. O equalizador cobre de **31 Hz a 14 kHz** e permite variar cada banda de **−12 a +12 dB**. Na mesma tela, você controla o reforço de graves, o pré-ganho e o limitador. Para guardar a combinação, volte ao topo e toque em **+ Salvar perfil**.
+
+## Vidro transparente nos controles
+
+<p align="center"><img src="imagens/ambar/barra-2.6.png" width="82%" alt="Barra de navegação transparente do Altomex no tema Âmbar"></p>
+
+A barra inferior reúne **Início**, **Biblioteca** e **Som**. Uma lente acompanha a troca de aba. Quando a lista passa por trás dela, a área selecionada amplia o conteúdo. O botão redondo à direita abre o **Painel**. As barras de ajuste e os botões do player também acompanham a cor do tema.
+
+- Para desligar o efeito, segure o sol e desative **Configurações → Aparência → Vidro nas barras e botões**.
+- As configurações anteriores ficam salvas ao atualizar. Para deixar os cartões iguais aos das imagens, toque no sol e selecione **Transparente**. Essa opção coloca o fosco em 0% e a transparência em 100%.
 
 ## Onde ouvir
 
@@ -92,6 +101,6 @@ A partir da versão 2.4, o Altomex consulta o GitHub ao abrir. Para verificar ma
 
 O player local e o equalizador funcionam offline, sem login, anúncios ou telemetria. Suas músicas e preferências ficam no aparelho. O app usa a internet para consultar versões e baixar a atualização quando você autoriza.
 
-*Capturas do Altomex 2.5 em uma simulação do Android 14, com músicas e dados de reprodução de exemplo.*
+*Capturas em Âmbar do Altomex 2.6 e exemplos de cores da versão 2.5 em uma simulação do Android 14, com músicas e dados de reprodução de exemplo.*
 
 O Altomex é um projeto independente, sem vínculo com fabricantes de equipamentos de áudio.
