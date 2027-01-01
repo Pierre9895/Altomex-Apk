@@ -31,7 +31,7 @@ Abra **Som** e role até **Ajuste fino**. O equalizador cobre de **31 Hz a 14 kH
 
 <p align="center"><img src="imagens/ambar/barra-2.6.png" width="82%" alt="Barra de navegação transparente do Altomex no tema Âmbar"></p>
 
-A barra inferior reúne **Início**, **Biblioteca** e **Som**. Uma lente acompanha a troca de aba. Quando a lista passa por trás dela, a área selecionada amplia o conteúdo. O botão redondo à direita abre o **Painel**. As barras de ajuste e os botões do player também acompanham a cor do tema.
+A barra inferior reúne **Início**, **Biblioteca** e **Som**. Uma lente acompanha a troca de aba. Os reflexos curvos acompanham a cor do tema. O botão redondo à direita abre o **Painel**. As barras de ajuste e os botões do player também acompanham a cor do tema.
 
 - Para desligar o efeito, segure o sol e desative **Configurações → Aparência → Vidro nas barras e botões**.
 - As configurações anteriores ficam salvas ao atualizar. Para deixar os cartões iguais aos das imagens, toque no sol e selecione **Transparente**. Essa opção coloca o fosco em 0% e a transparência em 100%.
