@@ -41,4 +41,11 @@ jobs:
           "$(dirname "$tools")/aapt" dump badging "$file" > "$RUNNER_TEMP/apk.txt"
           head -1 "$RUNNER_TEMP/apk.txt" | tee /dev/stderr | grep -F "package: name='br.altomex'" | grep -F "versionName='$VERSION'"
           test "$(gh release view "v$VERSION" --json isDraft --jq .isDraft)" = true
-          gh release upload "v$VERSION" "$file"
+          # Both files become available together when the draft is published.
+          jq -n --arg tag "v$VERSION" --arg name "$file" --arg hash "sha256:$SHA256" \
+            --arg repo "$GITHUB_REPOSITORY" --argjson size "$(stat -c %s "$file")" \
+            '{tag_name:$tag,draft:false,prerelease:false,assets:[{
+              name:$name,state:"uploaded",size:$size,digest:$hash,
+              browser_download_url:("https://github.com/"+$repo+"/releases/download/"+$tag+"/"+$name)
+            }]}' > "$RUNNER_TEMP/altomex.json"
+          gh release upload "v$VERSION" "$file" "$RUNNER_TEMP/altomex.json"
