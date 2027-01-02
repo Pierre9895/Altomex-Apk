@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Pierre9895/Altomex-Apk/releases/download/v2.6/Altomex-2.6.apk">Baixar o APK 2.6</a></strong>
+  <strong><a href="https://github.com/Pierre9895/Altomex-Apk/releases/download/v2.6.1/Altomex-2.6.1.apk">Baixar o APK 2.6.1</a></strong>
   &nbsp;·&nbsp; Android 9 ou superior
-  &nbsp;·&nbsp; <a href="https://github.com/Pierre9895/Altomex-Apk/releases/latest">Última versão</a>
+  &nbsp;·&nbsp; <a href="https://github.com/Pierre9895/Altomex-Apk/releases/latest">Última versão estável</a>
 </p>
 
 <h2 align="center">🟠 Tema Âmbar · Player e equalizador de 10 bandas</h2>
@@ -27,11 +27,11 @@
 
 Abra **Som** e role até **Ajuste fino**. O equalizador cobre de **31 Hz a 14 kHz** e permite variar cada banda de **−12 a +12 dB**. Na mesma tela, você controla o reforço de graves, o pré-ganho e o limitador. Para guardar a combinação, volte ao topo e toque em **+ Salvar perfil**.
 
-## Vidro transparente nos controles
+## Liquid Glass sobre fundo liso
 
-<p align="center"><img src="imagens/ambar/barra-2.6.png" width="82%" alt="Barra de navegação transparente do Altomex no tema Âmbar"></p>
+<p align="center"><img src="imagens/ambar/barra-2.6.1.png" width="82%" alt="As quatro posições da lente do Liquid Glass no tema Âmbar"></p>
 
-A barra inferior reúne **Início**, **Biblioteca** e **Som**. Uma lente acompanha a troca de aba. Os reflexos curvos acompanham a cor do tema. O botão redondo à direita abre o **Painel**. As barras de ajuste e os botões do player também acompanham a cor do tema.
+A barra compacta mantém o fundo liso. O Liquid Glass desenha uma cápsula transparente com reflexos nas bordas e uma lente móvel entre **Início**, **Biblioteca** e **Som**. O **Painel** fica em um botão redondo separado. O mini player ocupa menos espaço e a última música rola inteira acima dos controles.
 
 - Para desligar o efeito, segure o sol e desative **Configurações → Aparência → Vidro nas barras e botões**.
 - As configurações anteriores ficam salvas ao atualizar. Para deixar os cartões iguais aos das imagens, toque no sol e selecione **Transparente**. Essa opção coloca o fosco em 0% e a transparência em 100%.
@@ -46,6 +46,10 @@ O Altomex funciona com a saída de áudio escolhida no Android. Você pode usar 
 | **Caixas de som e fones Bluetooth** | Conecte o dispositivo nos ajustes do Android e selecione-o como saída de mídia. |
 | **Fones e alto-falantes com fio** | Conecte o cabo ou um adaptador de áudio compatível com o celular. |
 
+Toque em **Permitir BT** no topo e autorize **Dispositivos próximos** se quiser acompanhar a conexão. Ao detectar uma caixa ou fone novo, o Altomex sugere marca e modelo a partir do nome Bluetooth. Use **Confirmar** ou **Corrigir nomes**. Se aparecer mais de um dispositivo, toque no indicador e escolha um. A associação fica salva apenas no celular. O ponto verde e **Conectada** indicam que o Android informa uma conexão de áudio com o dispositivo confirmado. A saída ativa continua sob controle do Android.
+
+<p align="center"><img src="imagens/ambar/bluetooth.png" width="330" alt="Sugestão de marca e modelo em uma simulação do Android 15"></p>
+
 Em **Painel → Conexões**, consulte as saídas disponíveis. A leitura de bateria depende das informações fornecidas pelo dispositivo.
 
 ## Biblioteca e perfis de som
@@ -54,11 +58,15 @@ Em **Painel → Conexões**, consulte as saídas disponíveis. A leitura de bate
 2. Em **Biblioteca → + Músicas**, selecione as faixas salvas no celular. Toque em uma para ouvir e no coração para adicioná-la aos favoritos.
 3. Abra **Som** e experimente **Original**, **Assinatura**, **Bass Boost**, **Festa** ou **Voz**. Comece com o volume baixo, principalmente ao usar fones.
 
+Em **Biblioteca**, procure por título ou artista. Toque em **Ordenar** para escolher a ordem da lista, título, artista, faixas mais curtas ou mais longas. O app salva a escolha. Artista, duração e capa vêm dos arquivos. O coração com contorno marca as faixas que você ainda pode favoritar. A capa também aparece no tocador e no mini player. Sem capa, o disco gira durante a reprodução se as animações estiverem ligadas.
+
 <p align="center">
   <a href="imagens/ambar/biblioteca.jpg"><img src="imagens/ambar/biblioteca.jpg" width="45%" alt="Biblioteca com músicas, playlists e favoritos"></a>
   &nbsp;
   <a href="imagens/ambar/perfis.jpg"><img src="imagens/ambar/perfis.jpg" width="45%" alt="Perfis de som, curva de equalização e opção para salvar um perfil"></a>
 </p>
+
+[Ver o fim da lista com o mini player aberto](imagens/ambar/fim.jpg)
 
 ## Painel e visualizador
 
@@ -82,6 +90,8 @@ Role até **Luzes e visualizador** para ver as barras reagirem à música local.
 
 **Spotify, YouTube e YouTube Music.** Escolha o app em **Início**, abra-o e inicie a reprodução. Volte ao Altomex para pausar ou mudar de faixa. O Android envia esses comandos à mídia ativa. O equalizador processa o áudio do player local diretamente. Em outros apps, o efeito depende do Android e do suporte do reprodutor.
 
+O aviso **Só músicas do celular** aparece quando o efeito externo está desligado ou indisponível. Em **Som → Efeito externo**, ative **Spotify e YouTube**. Quando o Android aceitar o efeito, use **Testar redução por 3 segundos** com uma faixa tocando em volume baixo. Se o volume continuar igual, só o player local está confirmado.
+
 **Aparência.** Toque no sol para escolher **Âmbar**, **Oceano**, **Íris** ou **Jade**. Para criar sua própria cor, arraste o dedo na roda e solte. Em **Liquid Glass**, ajuste a transparência e o nível do fosco.
 
 <details>
@@ -97,10 +107,10 @@ Role até **Luzes e visualizador** para ver as barras reagirem à música local.
 
 ## Atualizações e privacidade
 
-A partir da versão 2.4, o Altomex consulta o GitHub ao abrir. Para verificar manualmente, segure o sol e toque em **Atualização do app → Verificar atualizações**. Instale sobre a versão anterior com a mesma assinatura para manter seus ajustes, playlists e favoritos.
+A partir da versão 2.4, o Altomex consulta o GitHub ao abrir. Com internet, toque em **Atualizar agora** e confirme a instalação no Android. Se escolher **Depois**, o aviso voltará na próxima abertura. Para verificar manualmente, segure o sol e toque em **Atualização do app → Verificar atualizações**. Instale sobre a versão anterior com a mesma assinatura para manter seus ajustes, playlists e favoritos.
 
 O player local e o equalizador funcionam offline, sem login, anúncios ou telemetria. Suas músicas e preferências ficam no aparelho. O app usa a internet para consultar versões e baixar a atualização quando você autoriza.
 
-*Capturas em Âmbar do Altomex 2.6 e exemplos de cores da versão 2.5 em uma simulação do Android 14, com músicas e dados de reprodução de exemplo.*
+*Capturas em Âmbar do Altomex 2.6.1 e exemplos de cores da versão 2.5 em simulações do Android 14 e 15, com músicas, capas, conexões e dados de reprodução de exemplo. Redmi Note 14 físico, áudio real dos apps externos e caixa Bluetooth real — **NÃO TESTADO** nesta versão.*
 
 O Altomex é um projeto independente, sem vínculo com fabricantes de equipamentos de áudio.
