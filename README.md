@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/Pierre9895/Altomex-Apk/releases/download/v2.6.1/Altomex-2.6.1.apk">Baixar o APK 2.6.1</a></strong>
+  <strong><a href="https://github.com/Pierre9895/Altomex-Apk/releases/download/v2.6.2/Altomex-2.6.2.apk">Baixar o APK 2.6.2</a></strong>
   &nbsp;·&nbsp; Android 9 ou superior
   &nbsp;·&nbsp; <a href="https://github.com/Pierre9895/Altomex-Apk/releases/latest">Última versão estável</a>
 </p>
@@ -107,7 +107,11 @@ O aviso **Só músicas do celular** aparece quando o efeito externo está deslig
 
 ## Atualizações e privacidade
 
-A partir da versão 2.4, o Altomex consulta o GitHub ao abrir. Com internet, toque em **Atualizar agora** e confirme a instalação no Android. Se escolher **Depois**, o aviso voltará na próxima abertura. Para verificar manualmente, segure o sol e toque em **Atualização do app → Verificar atualizações**. Instale sobre a versão anterior com a mesma assinatura para manter seus ajustes, playlists e favoritos.
+Se a versão antiga mostrar que o GitHub limitou as consultas, [baixe o APK 2.6.2 diretamente](https://github.com/Pierre9895/Altomex-Apk/releases/download/v2.6.2/Altomex-2.6.2.apk) e abra o arquivo em **Downloads**. Confirme a atualização sem desinstalar a versão anterior. Assim você mantém seus ajustes, playlists e favoritos.
+
+A partir da versão 2.6.2, o Altomex usa o arquivo pequeno `altomex.json` da versão estável do GitHub. A consulta automática bem-sucedida vale por uma hora, mesmo se você alternar entre o Altomex e o Spotify. A verificação só funciona com o app em primeiro plano. Se houver uma atualização conhecida e você escolher **Depois**, o aviso volta na próxima abertura, inclusive sem uma nova consulta.
+
+Para procurar antes da próxima consulta automática, segure o sol e toque em **Atualização do app → Verificar atualizações**. Aguarde um minuto entre consultas. Se o GitHub pedir uma pausa, o app mostra quando tentar de novo e respeita esse prazo mesmo após ser fechado. Use **Abrir downloads no GitHub** para acessar a página oficial pelo navegador. Escolha o arquivo com final **.apk**.
 
 O player local e o equalizador funcionam offline, sem login, anúncios ou telemetria. Suas músicas e preferências ficam no aparelho. O app usa a internet para consultar versões e baixar a atualização quando você autoriza.
 
